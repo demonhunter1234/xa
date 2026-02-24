@@ -1,0 +1,16 @@
+import turtle
+
+turtle.Screen().bgcolor("blue")
+turtle.Screen().setup(300, 400)
+
+polygon = turtle.Turtle()
+
+num_sides = 4        # Square has 4 sides
+side_length = 100
+angle = 360.0 / num_sides   # 90 degrees
+
+for i in range(num_sides):
+    polygon.forward(side_length)
+    polygon.right(angle)
+
+turtle.done()
